@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GerenciamentoVeiculos.Core/GerenciamentoVeiculos.Core.csproj" />
+  <Project Path="GerenciamentoVeiculos.Tests/GerenciamentoVeiculos.Tests.csproj" />
+  <Project Path="GerenciamentoVeiculos.UI/GerenciamentoVeiculos.UI.csproj" />
+</Solution>

@@ -1,0 +1,13 @@
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\bin\Debug\net10.0\GerenciamentoVeiculos.Core.deps.json
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\bin\Debug\net10.0\GerenciamentoVeiculos.Core.dll
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\bin\Debug\net10.0\GerenciamentoVeiculos.Core.pdb
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.csproj.AssemblyReference.cache
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.AssemblyInfoInputs.cache
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.AssemblyInfo.cs
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.csproj.CoreCompileInputs.cache
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.dll
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\refint\GerenciamentoVeiculos.Core.dll
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\GerenciamentoVeiculos.Core.pdb
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\ref\GerenciamentoVeiculos.Core.dll
+C:\Users\miguel\source\repos\GerenciamentoVeiculos\GerenciamentoVeiculos.Core\obj\Debug\net10.0\Gerencia.70B2C076.Up2Date

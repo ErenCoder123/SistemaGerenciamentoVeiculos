@@ -1,0 +1,162 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\infrastructure\\errorlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\infrastructure\\errorlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\domain\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\domain\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\domain\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\domain\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\domain\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\domain\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\domain\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\domain\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.core\\domain\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FC6882-B40C-2825-9F95-6F86DF293963}|GerenciamentoVeiculos.Core\\GerenciamentoVeiculos.Core.csproj|solutionrelative:gerenciamentoveiculos.core\\domain\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A17C0C-F61E-78B0-512D-1A8BEAC056B0}|GerenciamentoVeiculos.Tests\\GerenciamentoVeiculos.Tests.csproj|c:\\users\\miguel\\source\\repos\\gerenciamentoveiculos\\gerenciamentoveiculos.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A17C0C-F61E-78B0-512D-1A8BEAC056B0}|GerenciamentoVeiculos.Tests\\GerenciamentoVeiculos.Tests.csproj|solutionrelative:gerenciamentoveiculos.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBBA0AA9-18DA-4A61-9672-4303012A1E71}|GerenciamentoVeiculos.UI\\GerenciamentoVeiculos.UI.csproj|C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\gerenciamentoveiculos.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EBBA0AA9-18DA-4A61-9672-4303012A1E71}|GerenciamentoVeiculos.UI\\GerenciamentoVeiculos.UI.csproj|solutionrelative:gerenciamentoveiculos.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorLogger.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Infrastructure\\ErrorLogger.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Infrastructure\\ErrorLogger.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Infrastructure\\ErrorLogger.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Infrastructure\\ErrorLogger.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:54:51.929Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\BusinessException.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Domain\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\BusinessException.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Domain\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:54:38.035Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Moto.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Moto.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Domain\\Moto.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Moto.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Domain\\Moto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:54:03.588Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Carro.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Domain\\Carro.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Carro.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Domain\\Carro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:53:52.167Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Veiculo.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Domain\\Veiculo.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Veiculo.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Domain\\Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:53:34.776Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Marca.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Core\\Domain\\Marca.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Core\\Domain\\Marca.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Core\\Domain\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:53:07.482Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "GerenciamentoVeiculos.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T13:44:52.929Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "GerenciamentoVeiculos.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\miguel\\source\\repos\\GerenciamentoVeiculos\\GerenciamentoVeiculos.UI\\Form1.cs [Projeto]",
+              "RelativeToolTip": "GerenciamentoVeiculos.UI\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T13:42:22.463Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
