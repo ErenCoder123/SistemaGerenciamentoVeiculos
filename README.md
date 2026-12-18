@@ -71,7 +71,7 @@ O projeto foi desenvolvido com separação clara entre interface (`Gerenciamento
 **1. Clone o repositório**
 
 ```shell
-git clone [https://github.com/ErenCoder123/GerenciamentoVeiculos.git](https://github.com/ErenCoder123/GerenciamentoVeiculos.git)
+git clone https://github.com/ErenCoder123/GerenciamentoVeiculos.git
 ```
 
 **2. Configure o banco de dados**
@@ -79,7 +79,7 @@ git clone [https://github.com/ErenCoder123/GerenciamentoVeiculos.git](https://gi
 Abra o pgAdmin 4 (ou seu cliente PostgreSQL), crie um banco de dados chamado `GerenciamentoVeiculos` e execute o script:
 
 ```text
-database/script.sql
+bancodedados/script_branco.sql
 ```
 
 **3. Configure a conexão**
