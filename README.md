@@ -14,6 +14,7 @@ Aplicação desktop desenvolvida em **C# (.NET 10)** com **Windows Forms** e **P
 
 <img width="640" height="471" alt="TelaCadastroMarcas" src="https://github.com/user-attachments/assets/363e1bb1-52bc-4389-9cd4-d20ab80f66d1" />
 <br>
+
 - Tela de Cadastro de Veículos
 <br>
 
