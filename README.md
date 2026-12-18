@@ -71,7 +71,7 @@ O projeto foi desenvolvido com separação clara entre interface (`Gerenciamento
 **1. Clone o repositório**
 
 ```shell
-git clone [https://github.com/ErenCoder123/GerenciamentoVeiculos.git](https://github.com/ErenCoder123/SistemaGerenciamentoVeiculos)
+git clone https://github.com/ErenCoder123/SistemaGerenciamentoVeiculos
 ```
 
 **2. Configure o banco de dados**
