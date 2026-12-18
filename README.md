@@ -5,18 +5,24 @@ Aplicação desktop desenvolvida em **C# (.NET 10)** com **Windows Forms** e **P
 # Fluxo de Telas 
 - Tela Principal
 <br>
+
 <img width="461" height="294" alt="PrimeiraTela" src="https://github.com/user-attachments/assets/f8d379f2-3818-464e-974b-07800aef50cd" />
 <br>
+
 - Tela de Cadastro de Marcas
 <br>
+
 <img width="640" height="471" alt="TelaCadastroMarcas" src="https://github.com/user-attachments/assets/363e1bb1-52bc-4389-9cd4-d20ab80f66d1" />
 <br>
 - Tela de Cadastro de Veículos
 <br>
+
 <img width="862" height="569" alt="TelaCadastroVeiculos" src="https://github.com/user-attachments/assets/1855cef3-90be-41cc-a5c9-524682dda8f6" />
 <br>
+
 - Testes de Regra de Negócios Aprovados
 <br>
+
 <img width="791" height="395" alt="TestesAprovados" src="https://github.com/user-attachments/assets/d65e3661-e2f1-4909-a2a6-80564c75fa88" />
 
 
