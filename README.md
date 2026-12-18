@@ -3,8 +3,6 @@
 
 Sistema desktop desenvolvido em **C# (.NET 10) Windows Forms** com banco de dados **PostgreSQL** para gerenciamento de marcas e veículos, aplicando os conceitos de **Programação Orientada a Objetos (POO)**, separação em camadas, validações no banco de dados, auditoria via trigger e testes unitários.
 
-[docs/menu.png]
-
 ---
 
 ## Sumário
@@ -73,7 +71,7 @@ O projeto foi desenvolvido com separação clara entre interface (`Gerenciamento
 **1. Clone o repositório**
 
 ```shell
-git clone [https://github.com/SEU_USUARIO/GerenciamentoVeiculos.git](https://github.com/SEU_USUARIO/GerenciamentoVeiculos.git)
+git clone [https://github.com/ErenCoder123/GerenciamentoVeiculos.git](https://github.com/ErenCoder123/GerenciamentoVeiculos.git)
 ```
 
 **2. Configure o banco de dados**
