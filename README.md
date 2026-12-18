@@ -183,13 +183,9 @@ GerenciamentoVeiculos/
 ├── GerenciamentoVeiculos.Tests/
 │   └── VeiculoServiceTests.cs
 │
-├── database/
-│   └── script.sql
+├── bancodedados/
+│   └── script_banco.sql
 │
-├── docs/
-│   ├── menu.png
-│   ├── marcas.png
-│   └── veiculos.png
 │
 ├── .gitignore
 ├── GerenciamentoVeiculos.sln
